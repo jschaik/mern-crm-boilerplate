@@ -6,7 +6,10 @@ Deze opdracht maak je in folder `mern-crm-[jouw-naam]`.
 
 Klik op **'Use this template'** op de boilerplate-repository die je docent heeft gedeeld. Geef je nieuwe repo de naam `mern-crm-[jouw-naam]` en clone hem naar je computer.
 
-Voer in de `backend` folder `npm install` uit en zet een MongoDB Atlas database op zoals beschreven in de hoofd-README.
+> ⚠️ **Belangrijk — eerst `.gitignore` checken, dan pas `npm install`!**
+> Controleer of er in de `backend` folder een `.gitignore` staat met in elk geval `node_modules/` en `.env` erin. Staat die er niet? Maak hem dan zelf aan vóór je `npm install` draait. Zonder `.gitignore` push je straks duizenden bestanden uit `node_modules` naar GitHub.
+
+Voer daarna in de `backend` folder `npm install` uit en zet een MongoDB Atlas database op zoals beschreven in de hoofd-README.
 
 ## Opdracht
 
@@ -14,7 +17,9 @@ In deze eerste week zet je je backend volledig op: repository, database, environ
 
 ### Stap 1 — Repository en MongoDB Atlas opzetten
 
-- Clone je repository en voer `npm install` uit in de `backend` folder.
+- Clone je repository.
+- Check dat er in de `backend` folder een `.gitignore` staat met `node_modules/` en `.env` erin. Zo niet: maak hem zelf aan vóór je verder gaat.
+- Voer daarna `npm install` uit in de `backend` folder.
 - Maak een gratis MongoDB Atlas account aan.
 - Maak een M0 (FREE) cluster aan.
 - Maak een database user aan en bewaar het wachtwoord.
